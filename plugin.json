@@ -1,0 +1,6 @@
+{
+  "name": "skud-shift",
+  "version": "1.0.0",
+  "description": "Ежедневная обработка выгрузки СКУД по сменам",
+  "author": { "name": "Anvar" }
+}
